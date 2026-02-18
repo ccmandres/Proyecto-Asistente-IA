@@ -1,0 +1,5 @@
+SpeechRecognition
+sounddevice
+scipy
+pyttsx3
+python-dotenv
